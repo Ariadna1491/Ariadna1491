@@ -90,6 +90,39 @@ collections prioritization and executive reporting.
 
 [View Full Project](https://github.com/Ariadna1491/accounts-receivable-analytics)
 
+## Academic Projects
+
+### Music Library Management System
+
+A collaborative academic project developed as part of the Algorithms and Data Structures course in the Bachelor's Degree in Data Science at Universidad Nacional Guillermo Brown (UNaB).
+
+The project implements a music library management system, applying object-oriented programming, search and sorting algorithms, data structures and file persistence.
+
+**Key achievements:**
+
+- Implemented linear and binary search algorithms.
+- Applied selection sort and insertion sort algorithms.
+- Compared algorithm performance across datasets of 71 and 710 songs.
+- Implemented song management operations (CRUD).
+- Developed text and binary file persistence.
+- Applied data validation and custom exception handling.
+- Collaborated in a team using Git and GitHub.
+
+**Technologies:**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge)
+
+**University:** Universidad Nacional Guillermo Brown (UNaB)
+
+**Year:** 2026
+
+**Project Type:** Collaborative Academic Project
+
+[View Full Project](https://github.com/pjveyretou4578/ayed-tp-musica-geremias-lopez-veyretou)
+
 ## Languages
 
 - Spanish — Native
