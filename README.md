@@ -78,10 +78,18 @@ collections prioritization and executive reporting.
 - Achieved a financial reconciliation difference of $0.00.
 - Created an executive financial dashboard.
 
-**Technologies:** SQL Server, Python, Pandas, NumPy,
-Matplotlib, PyODBC and Jupyter Notebook.
+**Technologies:**
+
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-31748F?style=for-the-badge)
+![PyODBC](https://img.shields.io/badge/PyODBC-4479A1?style=for-the-badge)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 
 [View Full Project](https://github.com/Ariadna1491/accounts-receivable-analytics)
+
 ## Languages
 
 - Spanish — Native
