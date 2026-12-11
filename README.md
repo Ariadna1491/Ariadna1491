@@ -62,8 +62,26 @@ My goal is to leverage data and technology to improve financial processes, gener
 
 ## Portfolio Projects
 
-Currently building a financial data analytics portfolio using SQL and Python, focused on realistic business scenarios and synthetic datasets.
+### Accounts Receivable Analytics
 
+End-to-end financial data analytics project focused on
+accounts receivable aging, customer risk scoring,
+collections prioritization and executive reporting.
+
+**Key achievements:**
+
+- Processed 10,478 synthetic financial records.
+- Analyzed 5,000 invoices across 300 customers.
+- Developed a relational SQL Server database.
+- Built a rule-based customer risk scoring model.
+- Automated collections prioritization and reporting.
+- Achieved a financial reconciliation difference of $0.00.
+- Created an executive financial dashboard.
+
+**Technologies:** SQL Server, Python, Pandas, NumPy,
+Matplotlib, PyODBC and Jupyter Notebook.
+
+[View Full Project](https://github.com/Ariadna1491/accounts-receivable-analytics)
 ## Languages
 
 - Spanish — Native
