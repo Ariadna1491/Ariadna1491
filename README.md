@@ -26,6 +26,9 @@ My goal is to leverage data and technology to improve financial processes, gener
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-347B98?style=for-the-badge&logoColor=white)
 
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![DAX](https://img.shields.io/badge/DAX-18354D?style=for-the-badge)
+
 *Currently developing through hands-on projects.*
 
 **Tools & Development Environment**
@@ -89,6 +92,32 @@ collections prioritization and executive reporting.
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 
 [View Full Project](https://github.com/Ariadna1491/accounts-receivable-analytics)
+
+### SaaS Revenue Intelligence
+
+End-to-end SaaS financial analytics project focused on recurring revenue, customer and revenue retention, subscription renewals, and revenue forecasting.
+
+**Key achievements:**
+
+- Processed 8,887 synthetic records across 300 customers and four subscription plans.
+- Developed a relational SQL Server database and 10 SQL scripts.
+- Analyzed MRR, ARR, revenue movements, churn, retention and renewal performance.
+- Completed 35 data quality checks and reconciled SQL and Python results.
+- Evaluated four forecasting models; the selected model achieved a 3.21% validation MAPE.
+- Built five interactive Power BI report pages using DAX and financial KPIs.
+
+**Technologies:**
+
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-31748F?style=for-the-badge)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![DAX](https://img.shields.io/badge/DAX-18354D?style=for-the-badge)
+
+[View Full Project](https://github.com/Ariadna1491/saas-revenue-intelligence)
 
 ## Academic Projects
 
